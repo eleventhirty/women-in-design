@@ -32,7 +32,7 @@ img {
 }
 
 /*---- Styling typography ---*/
-h1, h2, blockquote {
+h1, h2, h3, blockquote {
     color: #7D2E23; 
     font-family: playfair-display, serif;
 }
