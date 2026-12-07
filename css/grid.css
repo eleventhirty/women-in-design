@@ -3,13 +3,13 @@
     .designers {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-      gap: 1rem;
-      max-width: 1100px;
+      gap: .5rem;
+      max-width: 1000px;
       margin: 0 auto 1rem;
       padding: 0 1rem;
     }
 
-      .designers a {
+    .designers a {
       border-bottom: none;
     }
 
@@ -34,7 +34,7 @@
     }
 
     .designer-card h3 {
-      font-size: 1.25rem;
+      font-size: 1.5rem;
       margin: 1rem;
       color: #111;
     }
@@ -42,7 +42,7 @@
     .designer-card p {
       margin: 0 1rem 1.5rem;
       color: #555;
-      font-size: 0.95rem;
+      
     }
 
     /* ====== RESPONSIVE ====== */
