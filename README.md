@@ -1,4 +1,4 @@
 # Women in Design
-[Version 1](https://eleventhirty.github.io/women-in-design/april-grieman.html)
+[Version 1](https://eleventhirty.github.io/women-in-design/)
 
 First HTML page
