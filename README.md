@@ -1,4 +1,3 @@
-# Women in Design
-[Version 1](https://eleventhirty.github.io/women-in-design/)
+# [Women in Design](https://eleventhirty.github.io/women-in-design/)
 
 First HTML page
